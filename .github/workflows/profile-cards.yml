@@ -1,0 +1,50 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: '17 15 * * *' # 00:17 KST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - 'package*.json'
+      - '.github/workflows/profile-cards.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Render with real data and check each SVG
+        run: |
+          test -s profile/data/github.json
+          npm run render
+          python3 -c 'import glob, xml.etree.ElementTree as ET; [ET.parse(file) for file in glob.glob("profile/cards/*.svg")]'
+      - name: Publish changed cards
+        run: |
+          git add -- README.md profile/cards
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh GitHub profile cards'
+            git push
+          fi

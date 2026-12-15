@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="76" viewBox="0 0 1280 76" role="img" aria-label="Pinned projects">
+<title>Pinned projects</title>
+<style>
+@font-face{font-family:JetBrains;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAUkABAAAAAACewAAATIAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhxaBmA/U1RBVDYAWBEICogUhl8LJAABNgIkA0QEIAWEHAcgDAcb+wejopSwOZD91QFPROyhN4SXMqFBXKKRcOi0MN0MOx6OjDhDGIYTML6poVlrFSoJIutPOqzhjL7E8/+sse77M5ho4hBJJFjTELcUb5vChmRauljJ9vc69UkOSmFQyUAcIFBk1f4m+Wy5gM5YucwT4chjOwIOE81ZE54nb2/biBNLugDjgIbdBV6BBxpbgD//GwvVbfSVmJTzZ7Gobvu6O+GDW9L3/hdmdobCiAMLPOtkTe1fy77xgEY2lbKq7MgyKECWNY5AlTdWY2EmSRgSbhNWTVi7QXeTgvX16wX9gIhBQTjERa95cxNs7R6chBIt/N+CAdoRP/xqatB8EiqQbXyAQvwzmQsuz+CYOJQgiDaBbkqnEmerrXewFxRSFySB80uyg754AYoeICNwsrMFwGfL+PbnHzF/mewvw94fTU31G8sKRXQrjMOwDj/DER7DvYOOY0OiNKLKMEBAocE4kWBcgVOgX7fSWsaKSuEDyxhIUjryu8n/a7kqoBvQ6hIJQ2AEYBUYBplBHqwD8wBEqZCoOBGl8IlBZDoaB1sIYnCyZrBJ3F811k8L/o5hj/oHmdcUcfMRwgHIXTL/O/GVA0IiJCeAnJzGyLY3vXs5TiNBm3Ra1nzLN4CyucTdKl8YoZwhbaTxHqg+UxjJhaUd7UMSZEcfUrq5FieasbXwzXrleJhiaoF4gK8GG5MRU7AwAUViJzsJbFtyB64sMrqw9TRP25gR3Z3t6iSIp7FmmKYkyJEop0ZRb/o8xD0J/CFIMSGx9SKx3m8gF5rS7t0G66rvpN+6kj5PN7sf4fO88kwxfTSfrJ9MujOZx+f3I4Ce60xq9fIqk5oIjgz4hRY8dz37O4OahVF2toR0B01jH3FQZxD0pAqg6AmyRsuq96TXssoag10h84KZSYXjsau4eKasa/9Ec7DTcbJZnvbG/+BS9MPEPdT0ekdh/GX8lPGyXLjxSRGzNxOGUXEGdfwODPcHx2m0EMuuGMNa3QHzPCi6u0IGy6pf8If8VNXVzSCiL48wF7PGKyb4ZTHcc8Huw8jLS146OhCcWEutXvYol0f11uDoE9ahCr2gJ+0Y6/LsfzAPa2IOtW/3zg3PD82xcVq8v8OaZ8Mhyzw0drvmxcagOiuvlCi0G8sdd2dX6Xz5ZG/fUGiCEc+hkcJAVvyaxKoctjvZntLl8rnB/tHIDILI0NTkQPuluHSNv/YdfW+3mC8GKJ7Qedx2gXZdSNR5wDehA52GRwpM9zV3gYRLAHUgqkoo17cG8+0pQR0XPNrM85VK50a3SPQHvnxeV5P43+d9x9b2mu2idCq04R/hQ/4AYXO8D2Bc10jNwjyq7Hc4h7ETMCrrT2ANeuGr+icBvglGnNHtuc7tb9Yo9LpPJL0H7/0uGHHoFaMMesZonIhUtsOMDrOG6Z32bQ8K/SYhDGF73/cwAtdwEmhJfXi0OIQxg4WERfD6sXh+aTQkKWMIJ4mjMoGVgPhx4kKmsdIykPkoRU9NT0dnps+hn59jSxhfLSwrjpZepKA4dyo9gJOyX/oxHoqeNlBRJhvAFrGdalQae6JYzNJ4nyxeBPdQFUVauHi8FI+309AIQ4Pfl7VGjcFJ0BzQqOYLLDIiLm//WXogfF9HXzsAAAA=) format("woff2")}
+svg{--shine:#FF8580}
+text{font-family:JetBrains,monospace;font-weight:600;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+ .pop,.flip,.drop,.rise,.draw,.sweep,.noise,.streak{
+  transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out infinite both}
+ .flip{animation-name:flip}.drop{animation-name:drop}.rise{animation-name:rise}
+ .draw{animation-name:draw;transform-origin:top}.sweep{animation-name:sweep}
+ .noise{animation-name:noise}.streak{animation-name:streak}
+}
+@keyframes pop{0%,100%{opacity:0;transform:scale(.25)}2%{opacity:1;transform:scale(1.08)}3%,97%{opacity:1;transform:scale(1)}}
+@keyframes rise{0%,100%{opacity:0;transform:translateY(6px)}3%,97%{opacity:1;transform:translateY(0)}}
+@keyframes flip{0%,100%{opacity:0;transform:scaleX(0)}3%{opacity:1;transform:scaleX(1.04)}4%,97%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,100%{opacity:0;transform:translateY(-20px)}2.5%,97%{opacity:1;transform:translateY(0)}}
+@keyframes draw{0%,100%{transform:scaleY(0)}10%,97%{transform:scaleY(1)}}
+@keyframes sweep{0%,100%{opacity:0;transform:scale(.25)}2%,14%,24%,97%{opacity:1;transform:scale(1);fill:#E1141A}18%{opacity:1;fill:var(--shine);transform:scale(1.08)}}
+@keyframes noise{0%,99%,100%{opacity:.76}4%,94%{opacity:0}}
+@keyframes streak{0%,100%{opacity:0;transform:scale(.5)}3%{opacity:1;transform:scale(1.22)}5%,97%{opacity:1;transform:scale(1)}}
+</style>
+<rect x="1" y="1" width="1278" height="74" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<rect x="39" y="31" width="13" height="13" rx="2" fill="#FF5156"/><text x="63" y="44" font-size="22" fill="#FBF3EC" text-anchor="start">projects</text><text x="185.6" y="44" font-size="17" fill="#A98F8B" text-anchor="start">pinned repositories</text>
+</svg>

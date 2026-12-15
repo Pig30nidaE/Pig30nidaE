@@ -1,0 +1,173 @@
+{
+  "username": "Pig30nidaE",
+  "name": "PIG30NIDAE",
+  "avatar": "avatar.png",
+  "role": "AI & Software Developer",
+  "affiliation": "42 Seoul Alumni",
+  "about": [
+    {
+      "message": "Build chess analysis tools with Foresight",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "Estimate GPU costs in pull requests with TrainCost",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "Classify cognitive states from smart ring data",
+      "date": "Oct 2026"
+    },
+    {
+      "message": "Verify cover letter claims in JobFit AI",
+      "date": "Aug 2026"
+    },
+    {
+      "message": "Build a real-time multiplayer game at 42 Seoul",
+      "date": "Jul 2024"
+    },
+    {
+      "message": "Join GitHub as Pig30nidaE",
+      "date": "Feb 2021"
+    }
+  ],
+  "stack": [
+    [
+      "C",
+      "C"
+    ],
+    [
+      "C++",
+      "Cplusplus"
+    ],
+    [
+      "Python",
+      "Python"
+    ],
+    [
+      "TypeScript",
+      "Typescript"
+    ],
+    [
+      "JavaScript",
+      "Javascript"
+    ],
+    [
+      "React",
+      "React"
+    ],
+    [
+      "Next.js",
+      "Nextdotjs"
+    ],
+    [
+      "FastAPI",
+      "Fastapi"
+    ],
+    [
+      "Django",
+      "Django"
+    ],
+    [
+      "scikit-learn",
+      "Scikitlearn"
+    ],
+    [
+      "Jupyter",
+      "Jupyter"
+    ],
+    [
+      "Docker",
+      "Docker"
+    ],
+    [
+      "Git",
+      "Git"
+    ],
+    [
+      "GitHub",
+      "Github"
+    ],
+    [
+      "Actions",
+      "Githubactions"
+    ],
+    [
+      "Linux",
+      "Linux"
+    ]
+  ],
+  "projects": [
+    {
+      "name": "42Seoul-Born2code",
+      "url": "https://github.com/Pig30nidaE/42Seoul-Born2code",
+      "description": "Rebuild C library functions, write a shell and render a 3D maze at 42 Seoul.",
+      "language": "C",
+      "tags": [
+        "POSIX",
+        "minishell",
+        "cub3D"
+      ]
+    },
+    {
+      "name": "Foresight",
+      "url": "https://github.com/Pig30nidaE/Foresight",
+      "description": "Review chess games with Stockfish and explore opening statistics.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "FastAPI",
+        "Chess"
+      ]
+    },
+    {
+      "name": "ft_transcendence",
+      "url": "https://github.com/Pig30nidaE/ft_transcendence",
+      "description": "Set up the Django backend for a real-time multiplayer game at 42 Seoul.",
+      "language": "Python",
+      "tags": [
+        "Django",
+        "Docker",
+        "WebSockets"
+      ]
+    },
+    {
+      "name": "ft_irc",
+      "url": "https://github.com/Pig30nidaE/ft_irc",
+      "description": "Run an IRC server that handles multiple chat channels with kqueue.",
+      "language": "C++",
+      "tags": [
+        "C++98",
+        "Sockets",
+        "kqueue"
+      ]
+    },
+    {
+      "name": "JobFIT_AI",
+      "url": "https://github.com/Pig30nidaE/JobFIT_AI",
+      "description": "Compare job postings with your skills and get a tailored study plan.",
+      "language": "Python",
+      "tags": [
+        "Google ADK",
+        "RAG",
+        "FastAPI"
+      ]
+    },
+    {
+      "name": "TrainCost",
+      "url": "https://github.com/Pig30nidaE/TrainCost",
+      "description": "Estimate GPU hours and training costs before merging a pull request.",
+      "language": "Python",
+      "tags": [
+        "ML",
+        "GitHub Actions"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "Github",
+      "url": "https://github.com/Pig30nidaE"
+    }
+  ]
+}
