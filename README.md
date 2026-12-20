@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Past year: 554 commits, 80 pull requests, 0 issues. 4 stars on original repositories, 25 public repositories."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Public code by size, excluding forks. Python 44%, Jupyter Notebook 33%, TypeScript 11%, Kotlin 4%, C 3%, Other 5%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Past year: 239 commits, 48 pull requests, 0 issues. 2 stars on original repositories, 24 public repositories."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Public code by size, excluding forks. Python 44%, Jupyter Notebook 36%, TypeScript 8%, Kotlin 4%, C 3%, Other 5%"></picture>
 </p>
 
 <p align="center">
